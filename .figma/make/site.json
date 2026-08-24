@@ -1,0 +1,12 @@
+{
+  "title": "Retrayce",
+  "description": "Streamline Alzheimer’s care with a user-friendly app that helps families set up and manage smart trays for tracking essential items and sending alerts.",
+  "language": "en",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
