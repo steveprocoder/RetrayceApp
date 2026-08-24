@@ -58,6 +58,6 @@ The live codebase on the Raspberry Pi is located at:
 `/home/oscar/ReactApp`
 
 To push new updates to the Pi, you have a few options, but all involve connecting to the Pi with a monitor.
-* **Using Git:** Run 'cd ReactApp' on the Pi and run `git pull`. BUT I've not setup git or any ssh keys so will require setup.
+* **Using Git:** Run `cd ReactApp` on the Pi and run `git pull`. BUT I've not setup git or any ssh keys so will require setup.
 * **Manual Transfer:** Download the files and transfer them.
 * **USB Stick (Recommended for speed):** If it's a large update or you don't want to SSH, just load the updated repository onto a USB stick and copy the files directly into `/home/oscar/ReactApp`.
