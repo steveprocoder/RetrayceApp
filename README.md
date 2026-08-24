@@ -1,2 +1,63 @@
-# RetrayceApp
-React web app for Retrayce
+# Retrayce Web App
+
+Hi team! 👋 Welcome to the GitHub repository for the Retrayce web app. 
+
+Below you'll find everything you need to get the app running locally on your own machine, connect it to the M5 Stack, and manage our team's Raspberry Pi deployment.
+
+## 💻 Local Development Setup
+
+To run this project on your own PC, make sure you have **[Node.js](https://nodejs.org/)** installed.
+
+1. **Clone the repository** to your local machine:
+   ```bash
+   git clone git@github.com:steveprocoder/RetrayceApp.git
+   ```
+2. **Navigate into the folder** and install the dependencies:
+   ```bash
+   cd RetrayceApp
+   npm install
+   ```
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+### Accessing the Website Locally
+Once the server is running, you can access the website from any device that is connected to the **same WiFi network** as your PC. Check your terminal for the exact local network address it gives you (it usually looks something like `http://xx.xx.xx.xx:8443`).
+
+---
+
+## 🔌 M5 Stick S3 Configuration
+
+For the app to communicate with the M5 Stick S3, they **must be on the same WiFi network**. 
+
+You will need to manually point the web app to the M5 Stick S3's IP address:
+1. Open `src/lib/store.tsx`.
+2. Locate the `M5STACK_IP` variable at the top of the file.
+3. Replace the value with your M5 Stack's current IP address.
+
+---
+
+## 🍓 Team Raspberry Pi Guide
+
+We have a dedicated Raspberry Pi set up to run this application headless (without a monitor) and it will **automatically run on boot**.
+
+### Connecting the Pi to WiFi & Finding the IP
+If you are moving the Pi to a new network, follow these steps:
+1. Turn off the Pi and remove the SD card.
+2. Plug the SD card into your laptop.
+3. Open the `wifi.txt` file on the SD card and update it with the new WiFi credentials.
+4. Put the SD card back into the Pi and turn it on.
+5. Wait for about 1 minute while it connects.
+6. Turn the Pi off, remove the SD card, and plug it back into your laptop. 
+7. Open the newly generated `pi_ip.txt` file to find the Pi's new IP address.
+8. Put the SD card back in the Pi, power it on, and you can now access the web app at that IP address!
+
+### Updating the Code on the Pi
+The live codebase on the Raspberry Pi is located at:
+`/home/oscar/ReactApp`
+
+To push new updates to the Pi, you have a few options, but all involve connecting to the Pi with a monitor.
+* **Using Git:** Run 'cd ReactApp' on the Pi and run `git pull`. BUT I've not setup git or any ssh keys so will require setup.
+* **Manual Transfer:** Download the files and transfer them.
+* **USB Stick (Recommended for speed):** If it's a large update or you don't want to SSH, just load the updated repository onto a USB stick and copy the files directly into `/home/oscar/ReactApp`.
