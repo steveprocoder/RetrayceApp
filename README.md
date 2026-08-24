@@ -27,15 +27,20 @@ Once the server is running, you can access the website from any device that is c
 
 ---
 
-## 🔌 M5 Stick S3 Configuration
+## 🔌 M5 Stack Configuration & Firmware
 
-For the app to communicate with the M5 Stick S3, they **must be on the same WiFi network**. 
+### Web App Configuration
+For the web app to communicate with the M5 Stack, they **must be on the same WiFi network**. 
 
-You will need to manually point the web app to the M5 Stick S3's IP address:
+You will need to manually point the web app to the M5 Stack's IP address:
 1. Open `src/lib/store.tsx`.
 2. Locate the `M5STACK_IP` variable at the top of the file.
 3. Replace the value with your M5 Stack's current IP address.
 
+### M5 Stack Stick S3 Firmware
+The code that runs on the M5 Stack Stick S3 device itself is also included in this repository.
+* **File Location:** You can find the code at `BASE_M5_CODE/BASE_M5_CODE.ino` (or `BASE_M5_CODE\BASE_M5_CODE.ino` on Windows).
+* **Editing & Flashing:** This file contains the C++ code that needs to be flashed to the base of the M5 Stick. You can open, edit, and flash this file to your device using the **[Arduino IDE](https://www.arduino.cc/en/software)**.
 ---
 
 ## 🍓 Team Raspberry Pi Guide
