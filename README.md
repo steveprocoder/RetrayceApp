@@ -61,3 +61,17 @@ To push new updates to the Pi, you have a few options, but all involve connectin
 * **Using Git:** Run `cd ReactApp` on the Pi and run `git pull`. BUT I've not setup git or any ssh keys so will require setup.
 * **Manual Transfer:** Download the files and transfer them.
 * **USB Stick (Recommended for speed):** If it's a large update or you don't want to SSH, just load the updated repository onto a USB stick and copy the files directly into `/home/oscar/ReactApp`.
+
+## 🤝 How to Contribute (For Team Members)
+
+Because this repository is public but protected, you cannot push changes directly to the `main` branch. Instead, we use the "Fork and Pull" workflow.
+
+1. **Fork the Repository:** Click the "Fork" button in the top right corner of this GitHub page to create a personal copy of the project on your own account.
+2. **Clone Your Fork:** Open your terminal and clone *your* new forked repository to your PC:
+   `git clone git@github.com:YOUR_USERNAME/RetrayceApp.git`
+3. **Make Your Changes:** Open the code, make your updates, and test them locally.
+4. **Push to Your Fork:** 
+   `git add .`
+   `git commit -m "Description of what I changed"`
+   `git push`
+5. **Open a Pull Request:** Go back to your forked repository on GitHub. You will see a banner prompting you to "Compare & pull request." Click it, write a brief description of your changes, and submit it for review!
